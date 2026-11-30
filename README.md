@@ -35,7 +35,7 @@ L'aniré actualitzant després de cada entrega com a registre del meu progrés.
 | Tasca | Estat |
 |-------|-------|
 | [AA1 – Teoria DHCP](RA01/UD2_Serveis_DHCP/AA1_Teoria_DHCP/) | ⏳ Pendent d'incorporar |
-| [AA2 – Servidor DHCP](RA01/UD2_Serveis_DHCP/AA2_Servidor_DHCP/) | ⏳ Pendent d'incorporar |
+| [AA2 – Servidor DHCP: activitat guiada amb Kea i Zorin](RA01/UD2_Serveis_DHCP/AA2_Servidor_DHCP/) | ✅ Lliurada |
 | [Avaluació: anàlisi del servei Kea DHCP](RA01/UD2_Serveis_DHCP/Avaluacio_Analisi_Kea/) | ✅ Lliurada |
 
 ---
